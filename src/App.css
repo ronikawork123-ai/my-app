@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+}
+
+/* Navbar */
+
+.navbar {
+  padding: 15px 0;
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  font-size: 16px;
+  margin-left: 15px;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #ffc107 !important;
+}
+
+/* Hero Section */
+
+.hero {
+  background: linear-gradient(120deg, #0d47a1, #1976d2);
+  color: white;
+  padding: 90px 0;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: bold;
+  line-height: 1.3;
+}
+
+.hero h1 span {
+  color: #ffc107;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin: 25px 0;
+}
+
+.hero img {
+  max-height: 350px;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Course Cards */
+
+.course-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  height: 100%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.course-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.course-card h3,
+.course-card h4 {
+  color: #0d6efd;
+  margin: 15px 0;
+}
+
+.course-icon {
+  font-size: 45px;
+  color: #0d6efd;
+  margin-bottom: 15px;
+}
+
+/* Statistics */
+
+.stats {
+  background: #0d6efd;
+  color: white;
+  padding: 50px 0;
+}
+
+.stats h2 {
+  font-size: 40px;
+  font-weight: bold;
+}
+
+/* Contact */
+
+.contact-form {
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 13px;
+}
+
+/* Footer */
+
+.footer {
+  background: #101c35;
+  color: white;
+  padding: 50px 0 20px;
+  margin-top: 40px;
+}
+
+.footer h3,
+.footer h4 {
+  color: #ffc107;
+  margin-bottom: 20px;
+}
+
+.footer a {
+  display: block;
+  text-decoration: none;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.footer a:hover {
+  color: #ffc107;
+}
+
+.social-icons {
+  display: flex;
+  gap: 20px;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.footer hr {
+  border-color: white;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .hero {
+    padding: 55px 0;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero img {
+    margin-top: 35px;
+  }
+
+  .hero .btn {
+    margin: 5px !important;
+  }
+
+  .navbar-nav {
+    padding-top: 15px;
+  }
+
+}
